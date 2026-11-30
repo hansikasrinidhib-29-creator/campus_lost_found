@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sign up · Campus Lost & Found</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;700;800&display=swap">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header id="site-header"></header>
+<main id="main" class="wrap">
+<div class="narrow panel">
+  <h1 style="font-size:2rem">Create your account</h1>
+  <div id="error" class="alert bad" role="alert" hidden></div>
+  <form id="form" novalidate>
+    <div class="field"><label for="name">Full name</label><input id="name" autocomplete="name" required minlength="2" maxlength="60"></div>
+    <div class="field"><label for="email">Email</label><input id="email" type="email" autocomplete="email" required></div>
+    <div class="field"><label for="password">Password</label><input id="password" type="password" autocomplete="new-password" required minlength="6"><div class="hint">At least 6 characters.</div></div>
+    <button class="btn" type="submit">Sign up</button>
+  </form>
+  <p class="muted">Already registered? <a href="/login.html">Log in</a></p>
+</div>
+</main>
+<footer id="site-footer"></footer>
+<script type="module" src="/js/register.js"></script>
+</body>
+</html>

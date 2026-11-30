@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My dashboard · Campus Lost & Found</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;700;800&display=swap">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header id="site-header"></header>
+<main id="main" class="wrap">
+<h1 style="font-size:2.2rem">My dashboard</h1>
+<div class="tabs" role="tablist" aria-label="Dashboard sections">
+  <button role="tab" id="tab-listings" aria-selected="true" aria-controls="view" data-tab="listings">My listings</button>
+  <button role="tab" id="tab-received" aria-selected="false" aria-controls="view" data-tab="received">Claims on my items</button>
+  <button role="tab" id="tab-sent" aria-selected="false" aria-controls="view" data-tab="sent">Claims I sent</button>
+</div>
+<div id="view" role="tabpanel"></div>
+</main>
+<footer id="site-footer"></footer>
+<script type="module" src="/js/dashboard.js"></script>
+</body>
+</html>

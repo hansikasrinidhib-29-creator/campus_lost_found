@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Admin dashboard · Campus Lost & Found</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;700;800&display=swap">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header id="site-header"></header>
+<main id="main" class="wrap">
+<h1 style="font-size:2.2rem">Admin dashboard</h1>
+<div id="stats" class="stats"></div>
+<div class="panel" style="margin-bottom:1.5rem"><h2>Listings by category</h2><div id="chart" class="bars"></div></div>
+<div class="tabs" role="tablist" aria-label="Admin sections">
+  <button role="tab" aria-selected="true" data-tab="items">All listings</button>
+  <button role="tab" aria-selected="false" data-tab="claims">All claims</button>
+  <button role="tab" aria-selected="false" data-tab="users">Users</button>
+</div>
+<div id="view" role="tabpanel"></div>
+</main>
+<footer id="site-footer"></footer>
+<script type="module" src="/js/admin.js"></script>
+</body>
+</html>

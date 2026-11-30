@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Report an item · Campus Lost & Found</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;700;800&display=swap">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header id="site-header"></header>
+<main id="main" class="wrap">
+<div class="panel narrow" style="max-width:44rem">
+  <h1 id="title" style="font-size:2rem">Report an item</h1>
+  <div id="dupes" class="alert warn" role="status" hidden></div>
+  <div id="error" class="alert bad" role="alert" hidden></div>
+  <form id="form" novalidate>
+    <fieldset class="field" style="border:0;padding:0;margin:0 0 1rem">
+      <legend style="font-weight:600;margin-bottom:.25rem">What happened?</legend>
+      <div class="seg">
+        <input type="radio" name="type" id="t-lost" value="lost" checked><label class="l-lost" for="t-lost">I lost something</label>
+        <input type="radio" name="type" id="t-found" value="found"><label class="l-found" for="t-found">I found something</label>
+      </div>
+    </fieldset>
+    <div class="field"><label for="name">Item name</label><input id="name" name="name" required minlength="2" maxlength="80" placeholder="e.g. Black backpack"></div>
+    <div class="filters" style="margin-bottom:1rem">
+      <div><label for="category">Category</label><select id="category" name="category" required></select></div>
+      <div><label for="location">Where?</label><select id="location" name="location" required></select></div>
+      <div><label for="date">Date</label><input id="date" name="date" type="date" required></div>
+    </div>
+    <div class="field"><label for="description">Description</label><textarea id="description" name="description" required minlength="10" maxlength="1000" placeholder="Colour, brand, marks, what was inside..."></textarea></div>
+    <div class="field"><label for="image">Photo (optional)</label><input id="image" name="image" type="file" accept="image/jpeg,image/png,image/webp"><div class="hint">JPG, PNG or WEBP, up to 2 MB.</div></div>
+    <button class="btn" type="submit" id="submit">Submit report</button>
+  </form>
+</div>
+</main>
+<footer id="site-footer"></footer>
+<script type="module" src="/js/report.js"></script>
+</body>
+</html>
