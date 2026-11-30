@@ -9,7 +9,7 @@ const Claim = require('./models/Claim');
 const daysAgo = n => new Date(Date.now() - n * 86400000);
 
 (async () => {
-  await mongoose.connect(process.env.MONGO_URI);
+  await mongoose.connect(process.env.MONGODB_URI);
   await Promise.all([User.deleteMany({}), Item.deleteMany({}), Claim.deleteMany({})]);
 
   const hash = await bcrypt.hash('password123', 10);
