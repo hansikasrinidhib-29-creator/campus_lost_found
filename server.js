@@ -41,10 +41,10 @@ app.use((err, req, res, next) => {
 });
 
 mongoose
-  .connect(process.env.MONGO_URI || 'mongodb://127.0.0.1:27017/campus_lost_found')
+  .connect(process.env.MONGODB_URI)
   .then(() => {
     console.log('MongoDB connected');
-    app.listen(PORT, () => console.log('Server running on http://localhost:' + PORT));
+    app.listen(PORT, () => console.log('Server running on port ' + PORT));
   })
   .catch(err => {
     console.error('MongoDB connection failed:', err.message);
